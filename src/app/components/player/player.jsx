@@ -1,11 +1,5 @@
 "use client"
 
-import dynamic from 'next/dynamic';
-
-const ClientSideComponent = dynamic(() => import('../components/ClientSideComponent'), {
-  ssr: false, // Isso garante que o componente só seja renderizado no cliente
-});
-
 import style from '@/app/components/player/player.module.css'
 import { useState } from 'react'
 
