@@ -1,0 +1,62 @@
+.player {
+    width: 17%;
+    height: 30vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 20px;
+}
+
+.name {
+    width: 80%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 40px;
+    background-color: transparent;
+    border: none;
+    color: white;
+}
+
+.score {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.points {
+    font-size: 100px;
+    color: white;
+}
+
+.buttons {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.button {
+    width: 80%;
+    height: 30%;
+    font-size: 30px;
+    text-align: center;
+    border-radius: 20px;
+    border: solid 2px black;
+    box-shadow: 2px 2px black;
+}
+
+#raise {
+    background-color: chartreuse;
+}
+
+#decrease {
+    background-color: red;
+}
